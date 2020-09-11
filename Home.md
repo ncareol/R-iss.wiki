@@ -71,6 +71,6 @@ The function that reads the NetCDF file uses the eolts package, which is install
     # to see the arguments to plotspec
     args(plotspec)
 
-    # exit (everything in R is a function)
+    # quit (everything in R is a function)
     q()
     # then generally enter "y" to save history and objects
