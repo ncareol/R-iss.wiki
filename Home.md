@@ -61,10 +61,10 @@ The function that reads the NetCDF file uses the eolts package, which is install
         momfile="moments_20191001.nc")
     dev.off()           # close pdf, it can now be viewed
 
-    # spectra plots from NIMA output, reorder=FALSE
+    # spectra plots from NIMA output
     pdf(file="/tmp/nima_spec.pdf",width=8,height=10.5)
     par(mfrow=c(6,4))   # 6x4 layout on pdf
-    plotspec(spcfile="spcmom_20191001.nc", reorder=FALSE,
+    plotspec(spcfile="spcmom_20191001.nc",
         momfile="moments_20191001.nc")
     dev.off()           # close pdf
 
