@@ -15,12 +15,14 @@ csh:
 
     cd my_git_place
     git clone git@github.com:ncareol/R-iss
+
 Build it
 
     cd R-iss/R
     make
 
 Set RCODE environment variable
+
 bash:
 
     export RCODE=$PWD/.RData
