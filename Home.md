@@ -1,7 +1,9 @@
 Some R code for ISS, initially a couple of functions to read and plot spectra.
 
 ## To use a built version on EOL servers
-The $RCODE environment variable is used below to load the compiled functions into an R session.
+R is installed and up-to-date on barolo and tikal.
+
+Set the RCODE environment variable, which is used below to load the compiled functions into an R session.
 
 bash:
 
@@ -45,7 +47,7 @@ csh:
     setenv NETCDF_DIR $PWD
 
 ## Run R
-The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers.
+The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
 
     R
     attach(Sys.getenv("RCODE"))     # attach the built code
