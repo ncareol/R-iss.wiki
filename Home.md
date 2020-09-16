@@ -64,12 +64,13 @@ The function that reads the NetCDF file uses the eolts package, which is install
     # longer time period
     dpar(start=utime("2019 10 1 23:47"),lenmin=5)
     # open at most 5 graphics windows
-    plotspec(ndev=5)
+    plotspec(layout=c(3,2))    # 3 columns of plots, 2 rows on a page
+    plotspec(layout=c(3,2), ndev=3)  # same layout, open at most 3 windows
 
-    # same plots in a PDF
+    # create plots in a PDF
     # clear interactive graphics windows
     pdf(file="/tmp/mapr_spec.pdf",width=8,height=10.5)
-    plotspec(ndev=1)
+    plotspec()
     dev.off()           # close pdf, it can now be viewed
 
     # to see the arguments to plotspec
