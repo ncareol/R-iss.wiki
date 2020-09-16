@@ -49,6 +49,8 @@ csh:
 ## Create spectra plots with R
 The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
 
+It can also run on a Mac, see [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages).
+
     R
     attach(Sys.getenv("RCODE"))     # attach the built code
 
