@@ -46,7 +46,7 @@ csh:
 
     setenv NETCDF_DIR $PWD
 
-## Run R
+## Create spectra plots with R
 The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
 
     R
