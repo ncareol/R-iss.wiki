@@ -49,7 +49,7 @@ csh:
 ## Spectra plots with R
 The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
 
-Plots can also be created on a Mac, once R and the R-eol packages are installed, and you clone R-iss and build it on the Mac. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages).
+Plots can also be created on a Mac, once R and the R-eol packages are installed. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages). Then clone R-iss and build it, as above, on the Mac,
 
     R
     attach(Sys.getenv("RCODE"))     # attach the built code
