@@ -16,7 +16,7 @@ csh:
 ## To clone and roll your own
 
     cd my_git_place
-    git clone git@github.com:ncareol/R-iss
+    git clone https://github.com/ncareol/R-iss.git
 
 Build it
 
