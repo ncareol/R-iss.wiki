@@ -52,23 +52,25 @@ The function that reads the NetCDF file uses the eolts package, which is install
     R
     attach(Sys.getenv("RCODE"))     # attach the built code
 
+    options(time.zone="UTC")
+    # choose a 1 minute time period
+    dpar(start=utime("2019 10 1 23:47"),lenmin=1)
+
     # generate all spectra plots on interactive window
-    plotspec(spcfile="01-Oct-2019_23-45-01.spc.nc",
-        momfile="moments_20191001.nc")
+    # The default input spcfile is "%d-%b-%Y_%H-%M-%S.spc.nc",
+    # and the default input moments is "moments_%Y%m%d.nc"
+    plotspec()
+
+    # longer time period
+    dpar(start=utime("2019 10 1 23:47"),lenmin=5)
+    # open at most 5 graphics windows
+    plotspec(ndev=5)
 
     # same plots in a PDF
+    # clear interactive graphics windows
     pdf(file="/tmp/mapr_spec.pdf",width=8,height=10.5)
-    par(mfrow=c(6,4))   # 6x4 layout on pdf
-    plotspec(spcfile="01-Oct-2019_23-45-01.spc.nc",
-        momfile="moments_20191001.nc")
+    plotspec(ndev=1)
     dev.off()           # close pdf, it can now be viewed
-
-    # spectra plots from NIMA output
-    pdf(file="/tmp/nima_spec.pdf",width=8,height=10.5)
-    par(mfrow=c(6,4))   # 6x4 layout on pdf
-    plotspec(spcfile="spcmom_20191001.nc",
-        momfile="moments_20191001.nc")
-    dev.off()           # close pdf
 
     # to see the arguments to plotspec
     args(plotspec)
