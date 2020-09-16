@@ -60,12 +60,13 @@ The function that reads the NetCDF file uses the eolts package, which is install
     # The default input spcfile is "%d-%b-%Y_%H-%M-%S.spc.nc",
     # and the default input moments is "moments_%Y%m%d.nc"
     plotspec()
+    plotspec(ndev=2)    # use two windows for plots
     plotspec(dB=TRUE)   # plot spectra in dB, 10*log10(x)
 
     # longer time period, more spectra
     dpar(start=utime("2019 10 1 23:47"),lenmin=5)
     plotspec(layout=c(3,2))    # 3 columns of plots, 2 rows on a page
-    plotspec(layout=c(3,2), ndev=3)  # same layout, open at most 3 windows
+    plotspec(layout=c(3,2), ndev=3)  # same layout, use at most 3 windows
 
     # create plots in a PDF
     pdf(file="/tmp/mapr_spec.pdf",width=8,height=10.5)
