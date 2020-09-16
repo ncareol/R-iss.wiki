@@ -61,9 +61,10 @@ It can also run on a Mac, see [Installing-and-Using-the-R-EOL-packages](https://
     # generate all spectra plots on interactive window
     # The default input spcfile is "%d-%b-%Y_%H-%M-%S.spc.nc",
     # and the default input moments is "moments_%Y%m%d.nc"
-    plotspec()
+    plotspec()          # default parameters
     plotspec(ndev=2)    # use two windows for plots
     plotspec(dB=TRUE)   # plot spectra in dB, 10*log10(x)
+    plotspec(xzoom=2, dB=TRUE)   # zoom in by factor of 2 in velocity
 
     # longer time period, more spectra
     dpar(start=utime("2019 10 1 23:47"),lenmin=5)
