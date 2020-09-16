@@ -60,6 +60,7 @@ The function that reads the NetCDF file uses the eolts package, which is install
     # The default input spcfile is "%d-%b-%Y_%H-%M-%S.spc.nc",
     # and the default input moments is "moments_%Y%m%d.nc"
     plotspec()
+    plotspec(dB=TRUE)   # plot spectra in dB, 10*log10(x)
 
     # longer time period, more spectra
     dpar(start=utime("2019 10 1 23:47"),lenmin=5)
