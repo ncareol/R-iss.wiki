@@ -13,7 +13,7 @@ csh:
 
     setenv RCODE ~maclean/git/R-iss/R/.RData
 
-## To clone and roll your own
+## To clone and build R-iss
 
     cd my_git_place
     git clone https://github.com/ncareol/R-iss.git
