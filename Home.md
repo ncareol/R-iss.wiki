@@ -46,7 +46,7 @@ csh:
 
     setenv NETCDF_DIR $PWD
 
-## Spectra plots with R
+## Spectra and Fuzzy plots with R
 The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
 
 Plots can also be created on a Mac, once R and the R-eol packages are installed. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages). Then clone R-iss and build it, as above, on the Mac,
@@ -78,6 +78,9 @@ Plots can also be created on a Mac, once R and the R-eol packages are installed.
 
     # to see the arguments to plotspec
     args(plotspec)
+
+    # plot one of the fuzzy variables, choose from "clutter", "doppler", "rfi":
+    plotfuzzy(vars="clutter")
 
     # quit (everything in R is a function)
     q()
