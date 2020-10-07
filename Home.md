@@ -1,5 +1,5 @@
 Some R code for ISS, initially a couple of functions to read and plot spectra.
-On EOL servers you can either use a built version of R-iss or clone and build your own.
+You can use a built version of R-iss on EOL servers, or clone and build your own.
 
 ## To use a built version on EOL servers
 R is installed and up-to-date on barolo and tikal.
