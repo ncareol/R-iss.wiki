@@ -17,6 +17,8 @@ csh:
 ## To clone and build R-iss
 R-iss can be run on Linux or Macs, assuming R and the eolts R package have been installed. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages). 
 
+Once that is done, do:
+
     cd my_git_place
     git clone https://github.com/ncareol/R-iss.git
 
