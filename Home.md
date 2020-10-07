@@ -2,7 +2,7 @@ Some R code for ISS, initially a couple of functions to read and plot spectra.
 You can use a built version of R-iss on EOL servers, or clone and build your own.
 
 ## To use a built version on EOL servers
-R is installed and up-to-date on barolo and tikal.
+The functions that read the NetCDF files use the eolts package from R-eol, which is installed on EOL servers barolo and tikal.
 
 Set the RCODE environment variable, which is used below to load the compiled functions into an R session.
 
@@ -15,6 +15,7 @@ csh:
     setenv RCODE ~maclean/git/R-iss/R/.RData
 
 ## To clone and build R-iss
+R-iss can be run on Linux or Macs, assuming R and the eolts R package have been installed. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages). 
 
     cd my_git_place
     git clone https://github.com/ncareol/R-iss.git
@@ -48,9 +49,6 @@ csh:
     setenv NETCDF_DIR $PWD
 
 ## Spectra and Fuzzy plots with R
-The function that reads the NetCDF file uses the eolts package, which is installed on EOL servers barolo and tikal.
-
-Plots can also be created on a Mac, once R and the R-eol packages are installed. See [Installing-and-Using-the-R-EOL-packages](https://github.com/NCAR/R-eol/wiki/Installing-and-Using-the-R-EOL-packages). Then clone R-iss and build it, as above, on the Mac,
 
     R
     attach(Sys.getenv("RCODE"))     # attach the built code
